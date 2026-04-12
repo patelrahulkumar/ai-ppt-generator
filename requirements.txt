@@ -1,0 +1,4 @@
+python-pptx
+langchain
+langchain-google-genai
+python-dotenv
