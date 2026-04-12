@@ -7,7 +7,7 @@
 
 ##  Overview
 
-AutoDeck AI converts raw Markdown input into structured, visually-rich PowerPoint presentations using Large Language Models (LLMs) and automated design pipelines.
+ai-ppt-generator AI converts raw Markdown input into structured, visually-rich PowerPoint presentations using Large Language Models (LLMs) and automated design pipelines.
 
 ---
 
