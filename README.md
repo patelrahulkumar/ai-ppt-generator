@@ -1,5 +1,5 @@
 <<<<<<< HEAD
-# AutoDeck AI 
+# ai-ppt-generator 
 
 ### LLM-Based Smart Presentation Generator with Visual Intelligence
 
